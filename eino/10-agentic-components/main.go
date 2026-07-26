@@ -8,6 +8,7 @@ import (
 	"os"
 
 	"github.com/cloudwego/eino-ext/components/model/agenticark"
+	// "github.com/cloudwego/eino-ext/components/model/ark"
 	"github.com/cloudwego/eino/components/model"
 	"github.com/cloudwego/eino/components/prompt"
 	"github.com/cloudwego/eino/components/tool"
