@@ -1,0 +1,7 @@
+order_id,user_id,amount,status,delay_days
+O1001,U01,299,delivered,0
+O1002,U02,159,delayed,5
+O1003,U03,499,delayed,9
+O1004,U04,89,cancelled,0
+O1005,U05,219,delayed,2
+O1006,U06,329,delayed,7
